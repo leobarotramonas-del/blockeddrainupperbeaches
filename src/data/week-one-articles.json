@@ -2095,5 +2095,118 @@
     "image": "/images/blog-w06-08-3-featured.webp",
     "width": 800,
     "height": 450
+  },
+  {
+    "site": 7,
+    "category": "Stormwater drains",
+    "serviceSlug": "stormwater-drains",
+    "photo": 45,
+    "seoTitle": "Hornsby Stormwater Pit Holds Water Between Storms",
+    "description": "A Hornsby stormwater pit stays full between rain events? Learn how to distinguish debris, a blocked outlet and poor pipe levels before repair.",
+    "imageAlt": "Finished outdoor drainage pit with an accessible grate",
+    "caption": "Persistent standing water calls for an outlet and level check, not only surface clearing.",
+    "introduction": "<p>A Hornsby stormwater pit that holds water for days between storms may have a blocked outlet, a low pit base or a pipe that does not fall properly. Some pits retain a small sump below the outlet by design, so the water level matters. Record the level after rain and in dry weather, then have the outlet and route assessed before paying for repeated clearing or excavation.</p>",
+    "takeaways": [
+      "Measure the water level relative to the visible outlet, if safe.",
+      "A small sump below the outlet is different from water covering it.",
+      "Repeated jetting cannot correct a pipe laid at poor fall.",
+      "Ask for the pit and pipe levels before choosing permanent repair."
+    ],
+    "faqs": [
+      [
+        "Should every stormwater pit be completely dry?",
+        "No. Some have a sump below the outlet that can retain water."
+      ],
+      [
+        "When is standing water concerning?",
+        "Water above the outlet or repeated overflow deserves assessment."
+      ],
+      [
+        "Can leaves cause a full pit?",
+        "They can obstruct the outlet, especially with silt."
+      ],
+      [
+        "Can a camera measure pipe fall?",
+        "Footage can show standing water, but level measurements may also be needed."
+      ],
+      [
+        "Will jetting lower the water level?",
+        "Only if removable material is causing the restriction."
+      ],
+      [
+        "Could the outlet be higher than the pit base?",
+        "Yes; a designed sump can sit below the outlet."
+      ],
+      [
+        "Should I lift a bolted lid?",
+        "No. Leave heavy or secured covers to a professional."
+      ],
+      [
+        "Can mosquitoes breed in standing water?",
+        "Persistent water should be assessed and managed appropriately."
+      ],
+      [
+        "What if the pit fills during light rain?",
+        "Check whether the outlet and connected line can carry the inflow."
+      ],
+      [
+        "What should the repair quote show?",
+        "The observed level, defect location, repair option and final flow check."
+      ]
+    ],
+    "body": "<h2 id=\"record-the-level-after-rain-and-on-a-dry-day\">Record the level after rain and on a dry day</h2><p>Photograph the pit from a safe position after rain and again after a dry period. If the outlet is visible through an accessible grate, note whether water sits below, level with or above it. Do not lift a heavy, bolted or flooded cover. Water below the outlet may be a sump that collects sediment. Water above it suggests the outlet or connecting pipe deserves closer attention. One image during a storm cannot establish whether the pit drains normally afterward.</p><h2 id=\"separate-a-sump-from-a-blocked-outlet\">Separate a sump from a blocked outlet</h2><p>Some pits are built with space below the outlet to catch sediment. That part may remain wet without stopping normal flow. A pit that stays filled over its outlet, smells, overflows during modest rain or sends water back toward a house presents a different question. Ask the contractor to identify the outlet height before recommending replacement. Installing a new pit at the same wrong level would leave the underlying issue unresolved.</p><h2 id=\"look-for-debris-and-shared-connections\">Look for debris and shared connections</h2><p>Leaves, silt and roots may restrict a pit outlet or buried pipe. Nearby downpipes and garden drains may join the same line, so note whether they also hold water. Clear loose litter from the grate only when safe and keep debris out of the pit. Do not push a rod through an unknown connection. If clearing changes the level for a short time, record when it rises again; that may indicate recurring sediment entry or a pipe defect.</p><h2 id=\"inspect-the-line-and-its-levels\">Inspect the line and its levels</h2><p>A drain specialist can trace access, clear the line where appropriate and use camera footage to inspect visible joints, root entry or standing water. Footage alone may not prove the exact gradient of a long pipe; levels and route measurements can help. Ask whether the pit itself is low, the outlet is restricted or the line holds water at a sag. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licensing guidance</a> applies to regulated repairs.</p><h2 id=\"choose-work-that-addresses-the-finding\">Choose work that addresses the finding</h2><p>Anton’s Plumbing & Gas offers broader <a href=\"https://antonsplumbingandgas.com.au/blocked-stormwater-pipe-solutions-for-better-home-drainage/\">stormwater pipe guidance</a>; this Hornsby article’s main service destination is the Upper North Shore stormwater page. A clean-out may solve a sediment blockage. A collapsed line, poor fall or low outlet needs a different repair decision. Ask for the location, access method and likely effect on the pit water level. Avoid accepting a second jet as a permanent solution when the pit remains full immediately afterward.</p><h2 id=\"check-performance-after-work\">Check performance after work</h2><p>Request photos or footage of the finding, a clear scope and a controlled flow test. If a sump is intended, the final result need not be a completely dry pit; it should discharge above the outlet without backing up. Record the remaining normal water level for future comparison. If paving or planting must be disturbed, agree on reinstatement before work starts. A later rain check can confirm that the pit does not overflow and that nearby drains behave as expected.</p>",
+    "conclusion": "The important question is whether water sits below a designed outlet or above a restricted one. Check the level and pipe route before deciding between cleaning and repair.",
+    "ctaAnchor": "Hornsby stormwater drain service",
+    "ctaTail": "Tell Blocked Drains Upper North Shore how long the water stays and whether it covers the outlet.",
+    "check": [
+      "Dry-weather level",
+      "After a dry day, is the water below the outlet, at it or above it? Observe only if safe."
+    ],
+    "id": "W07-08-1",
+    "title": "A Hornsby Stormwater Pit Holds Water Between Storms: Blockage or Outlet Level?",
+    "slug": "a-hornsby-stormwater-pit-holds-water-between-storms-blockage-or-outlet-level",
+    "date": "2026-12-02",
+    "updatedDate": "2026-12-02",
+    "indexPath": "/blog/",
+    "path": "/blog/a-hornsby-stormwater-pit-holds-water-between-storms-blockage-or-outlet-level/",
+    "service": "/services/stormwater-drains",
+    "serviceURL": "/services/stormwater-drains/",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "record-the-level-after-rain-and-on-a-dry-day",
+        "label": "Record the level after rain and on a dry day"
+      },
+      {
+        "depth": 2,
+        "id": "separate-a-sump-from-a-blocked-outlet",
+        "label": "Separate a sump from a blocked outlet"
+      },
+      {
+        "depth": 2,
+        "id": "look-for-debris-and-shared-connections",
+        "label": "Look for debris and shared connections"
+      },
+      {
+        "depth": 2,
+        "id": "inspect-the-line-and-its-levels",
+        "label": "Inspect the line and its levels"
+      },
+      {
+        "depth": 2,
+        "id": "choose-work-that-addresses-the-finding",
+        "label": "Choose work that addresses the finding"
+      },
+      {
+        "depth": 2,
+        "id": "check-performance-after-work",
+        "label": "Check performance after work"
+      }
+    ],
+    "words": 867,
+    "image": "/images/blog-w07-08-1-featured.webp",
+    "width": 640,
+    "height": 854
   }
 ]
