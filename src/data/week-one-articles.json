@@ -2208,5 +2208,118 @@
     "image": "/images/blog-w07-08-1-featured.webp",
     "width": 640,
     "height": 854
+  },
+  {
+    "site": 7,
+    "category": "Blocked drains",
+    "serviceSlug": "cctv-drain-inspections",
+    "photo": 48,
+    "seoTitle": "St Ives Sewer Smell After Rain | Inspection Guide",
+    "description": "A St Ives sewer smell appears after rain without a backup? Learn how to separate a cap, vent or buried drain fault and when CCTV inspection helps.",
+    "imageAlt": "Drain jetting equipment at an outdoor access point",
+    "caption": "Rain-related odour needs a timing record as well as a look at the drain route.",
+    "introduction": "<p>A sewer smell at a St Ives property after rain can occur even while toilets and showers drain normally. Wet ground may make a damaged inspection cap, gully, vent path or buried pipe defect more noticeable. Do not open sewer fittings or assume the rainwater system is connected to the sewer. Record where and when the odour appears, then ask a licensed drainer to inspect the accessible points and decide whether CCTV is useful.</p>",
+    "takeaways": [
+      "Record the odour location during and after rain.",
+      "Note whether any fixture gurgles or drains slowly.",
+      "Do not open sewer caps or pour chemicals into them.",
+      "Use camera evidence when a buried pipe defect is suspected."
+    ],
+    "faqs": [
+      [
+        "Can sewer odour occur without a backup?",
+        "Yes. A cap, vent or pipe defect may release odour before flow is affected."
+      ],
+      [
+        "Why does rain change the smell?",
+        "Wet conditions may alter how an existing opening or defect is noticed."
+      ],
+      [
+        "Does this prove stormwater enters the sewer?",
+        "No. The two systems must be traced before that conclusion."
+      ],
+      [
+        "Should I open an inspection cap to check?",
+        "No. Leave sewer access to a suitably equipped professional."
+      ],
+      [
+        "Can a camera identify a damaged pipe?",
+        "It can show internal defects and obstructions along an accessible drain route."
+      ],
+      [
+        "Can a camera test a cap seal?",
+        "No. The cap and surrounding fitting need direct inspection."
+      ],
+      [
+        "What if the smell is near a gully?",
+        "The gully, trap and nearby drainage should be assessed."
+      ],
+      [
+        "Should I use chemical drain cleaner?",
+        "No. It does not locate an odour escape path and can create hazards."
+      ],
+      [
+        "When is the problem urgent?",
+        "Visible sewage, indoor overflow or a strong persistent gas-like smell needs prompt attention."
+      ],
+      [
+        "What records help?",
+        "Rain timing, odour location, fixture behaviour and any prior drain repairs."
+      ]
+    ],
+    "body": "<h2 id=\"map-the-odour-and-the-rainfall\">Map the odour and the rainfall</h2><p>Write down whether the smell starts during rain, immediately afterward or a day later. Mark its strongest location from a safe distance: inspection opening, overflow gully, vent area or indoor floor waste. Wind and wet surfaces can move odour, so revisit the observation without opening anything. Note whether water pools over a cap or near a wall. If sewage is visible, avoid contact and seek prompt drainage help.</p><h2 id=\"check-fixture-behaviour-separately\">Check fixture behaviour separately</h2><p>A drain can release odour before it backs up. Still, gurgling, slow discharge or a rising gully gives a drainer important clues about a restriction. Note whether the toilet, shower and laundry all behave normally through ordinary use. Do not flush repeatedly to force a backup. An odour that occurs only outside after rain may start at an access fitting or vent, while an indoor smell could involve a trap or building fixture.</p><h2 id=\"inspect-accessible-fittings-before-assuming-a-pipe-break\">Inspect accessible fittings before assuming a pipe break</h2><p>A suitably licensed drainer can check caps, sealing surfaces, gullies and accessible venting. A cracked cover or loose fitting may release odour without a damaged underground main. If damp ground or staining surrounds a pipe route, the investigation may extend below the surface. Ask the contractor which physical evidence justifies a camera run. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">licensing guidance</a> covers sanitary drainage work.</p><h2 id=\"use-cctv-to-answer-a-defined-question\">Use CCTV to answer a defined question</h2><p>The local <a href=\"https://blockeddrainsuppernorthshore.com.au/services/cctv-drain-inspections/\">St Ives CCTV drain inspection service</a> can document an accessible pipe’s internal condition when roots, a broken joint or a recurrent obstruction is suspected. Ask for footage and an approximate defect location. A camera cannot prove that an external cap is gas-tight or that stormwater is connected to sewer. Anton’s Plumbing & Gas describes the wider <a href=\"https://antonsplumbingandgas.com.au/service/blocked-drain/\">Sydney blocked drains service</a> if the inspection finds an actual blockage.</p><h2 id=\"keep-sewer-and-stormwater-findings-distinct\">Keep sewer and stormwater findings distinct</h2><p>Rain-related timing does not by itself establish a cross-connection. A surface pit may carry stormwater while a nearby capped opening serves the sanitary sewer. The drainer should identify each line from plans and observed connections before recommending work. If a shared line or public asset may be involved, clarify ownership and access before repairs. Avoid covering an odorous opening with soil or concrete; the next inspection may need that access.</p><h2 id=\"confirm-the-finding-through-later-weather\">Confirm the finding through later weather</h2><p>After a cap, gully or pipe repair, record whether odour returns during the next normal rain. Check that covers remain seated and fixtures still drain freely. Keep the inspection footage, repair location and any line plan. If the smell persists with a clean pipe and sound cap, ask for a wider vent or building-drain investigation rather than paying for repeated pipe clearing without evidence of a blockage.</p>",
+    "conclusion": "Rain-linked sewer smell without a backup still deserves a structured check. Start with timing and accessible fittings, then use CCTV when the buried pipe condition is the question.",
+    "ctaAnchor": "St Ives CCTV drain inspections",
+    "ctaTail": "Tell Blocked Drains Upper North Shore where the smell is strongest and how long after rain it appears.",
+    "check": [
+      "Rain and odour log",
+      "Note rainfall timing, odour location, slow fixtures and any visible sewage or wet ground."
+    ],
+    "id": "W07-08-2",
+    "title": "A St Ives Sewer Smells After Rain but Does Not Back Up: What Should Be Inspected?",
+    "slug": "a-st-ives-sewer-smells-after-rain-but-does-not-back-up-what-should-be-inspected",
+    "date": "2026-12-04",
+    "updatedDate": "2026-12-04",
+    "indexPath": "/blog/",
+    "path": "/blog/a-st-ives-sewer-smells-after-rain-but-does-not-back-up-what-should-be-inspected/",
+    "service": "/services/cctv-drain-inspections",
+    "serviceURL": "/services/cctv-drain-inspections/",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "map-the-odour-and-the-rainfall",
+        "label": "Map the odour and the rainfall"
+      },
+      {
+        "depth": 2,
+        "id": "check-fixture-behaviour-separately",
+        "label": "Check fixture behaviour separately"
+      },
+      {
+        "depth": 2,
+        "id": "inspect-accessible-fittings-before-assuming-a-pipe-break",
+        "label": "Inspect accessible fittings before assuming a pipe break"
+      },
+      {
+        "depth": 2,
+        "id": "use-cctv-to-answer-a-defined-question",
+        "label": "Use CCTV to answer a defined question"
+      },
+      {
+        "depth": 2,
+        "id": "keep-sewer-and-stormwater-findings-distinct",
+        "label": "Keep sewer and stormwater findings distinct"
+      },
+      {
+        "depth": 2,
+        "id": "confirm-the-finding-through-later-weather",
+        "label": "Confirm the finding through later weather"
+      }
+    ],
+    "words": 835,
+    "image": "/images/blog-w07-08-2-featured.webp",
+    "width": 800,
+    "height": 1067
   }
 ]
