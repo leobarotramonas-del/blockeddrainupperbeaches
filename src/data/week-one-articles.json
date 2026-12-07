@@ -2321,5 +2321,118 @@
     "image": "/images/blog-w07-08-2-featured.webp",
     "width": 800,
     "height": 1067
+  },
+  {
+    "site": 7,
+    "category": "Drain repairs",
+    "serviceSlug": "drain-repairs",
+    "photo": "blog-content/week-07/gordon-sewer-relining.svg",
+    "seoTitle": "Gordon Sewer Relining Quote | Camera Evidence",
+    "description": "A Gordon sewer repair quote proposes relining? Check that the camera footage shows the defect, pipe shape, access and branch connections first.",
+    "imageAlt": "Illustration of a sewer liner, junction and inspection camera",
+    "caption": "Illustration: a relining quote should be grounded in footage of the pipe that will be lined.",
+    "introduction": "<p>Before accepting a Gordon sewer relining quote, ask to see the camera footage that identifies the defect and shows the full proposed lining route. The pipe must be suitable in shape and condition, and the quote must account for branch connections and inspection access. Relining can be useful for some defects, but a camera finding alone is not enough unless it explains why that method fits this pipe.</p>",
+    "takeaways": [
+      "Get full footage and a measured fault location.",
+      "Check pipe shape, collapse and access along the whole route.",
+      "Identify every branch and junction that must stay open.",
+      "Ask for completion inspection and exclusions in writing."
+    ],
+    "faqs": [
+      [
+        "Why is a camera needed before relining?",
+        "It shows the pipe route and defects the liner must address."
+      ],
+      [
+        "Can a collapsed pipe be lined?",
+        "A severe collapse may need another method; suitability must be assessed."
+      ],
+      [
+        "What if there are multiple junctions?",
+        "The quote must explain how they will remain open or be reinstated."
+      ],
+      [
+        "Is a metre rate enough?",
+        "No. Access, preparation, branches and completion testing matter."
+      ],
+      [
+        "Should the pipe be cleaned first?",
+        "Often the contractor needs a clear view and a prepared surface."
+      ],
+      [
+        "Does a crack always need relining?",
+        "No. A local repair or monitoring may be suitable."
+      ],
+      [
+        "Can a liner fix a displaced joint?",
+        "Only where geometry and condition permit a sound installation."
+      ],
+      [
+        "What footage should I keep?",
+        "The original run and post-work inspection with distances."
+      ],
+      [
+        "Who checks sewer responsibility?",
+        "The owner and contractor should confirm the fault boundary."
+      ],
+      [
+        "What should the finished result show?",
+        "An open bore, addressed defect and usable connected branches."
+      ]
+    ],
+    "body": "<h2 id=\"see-the-defect-and-the-proposed-route\">See the defect and the proposed route</h2><p>Ask the contractor to show the crack, root entry or damaged joint that prompted the quote. The footage should continue far enough in both directions to establish where sound pipe begins and ends. Note the access opening, direction, distance and pipe material. A short clip of one crack does not establish that the rest of the proposed lining length is suitable. Ask for the full recording so another contractor can assess the same evidence if needed.</p><h2 id=\"check-geometry-and-preparation\">Check geometry and preparation</h2><p>Relining needs a route that can be cleaned, prepared and lined without losing a usable bore. Sharp offsets, severe collapse, standing water, unknown connections or restricted access may change the method or scope. Ask what preparation is included and what happens if cleaning reveals a larger defect. A quote should distinguish assumptions from confirmed footage findings. A reliable scope may include a contingency for a hidden section, but it should explain when that would be used.</p><h2 id=\"account-for-branches-and-junctions\">Account for branches and junctions</h2><p>Identify every connected fixture or branch along the proposed liner. The contractor should state how each will be located and reopened where required. A pipe that looks smooth on the final camera pass is not a successful repair if a branch has been covered. Ask whether the footage shows the junctions clearly and whether access from both ends is possible. Keep the property’s sewer service diagram if available.</p><h2 id=\"compare-methods-on-the-same-evidence\">Compare methods on the same evidence</h2><p>A short isolated defect might be excavated and replaced, while a longer suitable run might favour relining. Ask each quote to address the same fault location, length, access, restoration and completion checks. <a href=\"https://antonsplumbingandgas.com.au/service/drain-camera-inspection/\">Antons Plumbing & Gas explains drain camera inspection</a> as a way to locate faults; the local <a href=\"https://blockeddrainsuppernorthshore.com.au/services/drain-repairs/\">Gordon drain repair service</a> remains the direct booking path. Avoid assuming one method is always less disruptive or cheaper without the site details.</p><h2 id=\"confirm-responsibility-before-work\">Confirm responsibility before work</h2><p>A camera location near a connection does not alone establish who owns the pipe. <a href=\"https://www.sydneywater.com.au/faults-works/wastewater-blockages.html\">Sydney Water’s wastewater blockage guidance</a> explains that responsibility depends on where the fault is. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licensing information</a> covers regulated repair work. Clarify access to neighbouring or shared property before ground is opened or a liner is installed. The quote should state the identified private section and any exclusions.</p><h2 id=\"require-a-completion-record\">Require a completion record</h2><p>Ask for a post-work camera run that shows the repaired length, the original defect position and each branch or junction. Keep the before-and-after footage, material information and any required compliance documents. If a section could not be viewed, the report should say so plainly. A dry or clear pipe immediately after lining does not replace a check that the intended connections work in ordinary use.</p>",
+    "conclusion": "A relining proposal should follow the pipe evidence. Check the complete route, junction plan and completion test before comparing it with other repair options.",
+    "ctaAnchor": "Gordon sewer drain repairs",
+    "ctaTail": "Tell Blocked Drains Upper North Shore what the existing camera report shows and where the fault was measured.",
+    "check": [
+      "Quote evidence",
+      "Does the footage show the full route, every junction and a repairable pipe shape?"
+    ],
+    "id": "W07-08-3",
+    "title": "A Gordon Sewer Repair Quote Proposes Relining: What Must the Camera Show First?",
+    "slug": "a-gordon-sewer-repair-quote-proposes-relining-what-must-the-camera-show-first",
+    "date": "2026-12-07",
+    "updatedDate": "2026-12-07",
+    "indexPath": "/blog/",
+    "path": "/blog/a-gordon-sewer-repair-quote-proposes-relining-what-must-the-camera-show-first/",
+    "service": "/services/drain-repairs",
+    "serviceURL": "/services/drain-repairs/",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "see-the-defect-and-the-proposed-route",
+        "label": "See the defect and the proposed route"
+      },
+      {
+        "depth": 2,
+        "id": "check-geometry-and-preparation",
+        "label": "Check geometry and preparation"
+      },
+      {
+        "depth": 2,
+        "id": "account-for-branches-and-junctions",
+        "label": "Account for branches and junctions"
+      },
+      {
+        "depth": 2,
+        "id": "compare-methods-on-the-same-evidence",
+        "label": "Compare methods on the same evidence"
+      },
+      {
+        "depth": 2,
+        "id": "confirm-responsibility-before-work",
+        "label": "Confirm responsibility before work"
+      },
+      {
+        "depth": 2,
+        "id": "require-a-completion-record",
+        "label": "Require a completion record"
+      }
+    ],
+    "words": 806,
+    "image": "/images/blog-w07-08-3-featured.webp",
+    "width": 960,
+    "height": 600
   }
 ]
